@@ -67,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0724-find-pivot-index](https://github.com/nikhilsharm23/75daysLeetcodeChallenge/tree/master/0724-find-pivot-index) |
 | [0739-daily-temperatures](https://github.com/nikhilsharm23/75daysLeetcodeChallenge/tree/master/0739-daily-temperatures) |
 | [0778-swim-in-rising-water](https://github.com/nikhilsharm23/75daysLeetcodeChallenge/tree/master/0778-swim-in-rising-water) |
+| [0845-longest-mountain-in-array](https://github.com/nikhilsharm23/75daysLeetcodeChallenge/tree/master/0845-longest-mountain-in-array) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/nikhilsharm23/75daysLeetcodeChallenge/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0875-koko-eating-bananas](https://github.com/nikhilsharm23/75daysLeetcodeChallenge/tree/master/0875-koko-eating-bananas) |
 | [0881-boats-to-save-people](https://github.com/nikhilsharm23/75daysLeetcodeChallenge/tree/master/0881-boats-to-save-people) |
@@ -275,6 +276,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/nikhilsharm23/75daysLeetcodeChallenge/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0658-find-k-closest-elements](https://github.com/nikhilsharm23/75daysLeetcodeChallenge/tree/master/0658-find-k-closest-elements) |
 | [0680-valid-palindrome-ii](https://github.com/nikhilsharm23/75daysLeetcodeChallenge/tree/master/0680-valid-palindrome-ii) |
+| [0845-longest-mountain-in-array](https://github.com/nikhilsharm23/75daysLeetcodeChallenge/tree/master/0845-longest-mountain-in-array) |
 | [0881-boats-to-save-people](https://github.com/nikhilsharm23/75daysLeetcodeChallenge/tree/master/0881-boats-to-save-people) |
 | [0905-sort-array-by-parity](https://github.com/nikhilsharm23/75daysLeetcodeChallenge/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/nikhilsharm23/75daysLeetcodeChallenge/tree/master/0922-sort-array-by-parity-ii) |
@@ -369,6 +371,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0152-maximum-product-subarray](https://github.com/nikhilsharm23/75daysLeetcodeChallenge/tree/master/0152-maximum-product-subarray) |
 | [0410-split-array-largest-sum](https://github.com/nikhilsharm23/75daysLeetcodeChallenge/tree/master/0410-split-array-largest-sum) |
 | [0509-fibonacci-number](https://github.com/nikhilsharm23/75daysLeetcodeChallenge/tree/master/0509-fibonacci-number) |
+| [0845-longest-mountain-in-array](https://github.com/nikhilsharm23/75daysLeetcodeChallenge/tree/master/0845-longest-mountain-in-array) |
 | [0918-maximum-sum-circular-subarray](https://github.com/nikhilsharm23/75daysLeetcodeChallenge/tree/master/0918-maximum-sum-circular-subarray) |
 | [1186-maximum-subarray-sum-with-one-deletion](https://github.com/nikhilsharm23/75daysLeetcodeChallenge/tree/master/1186-maximum-subarray-sum-with-one-deletion) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/nikhilsharm23/75daysLeetcodeChallenge/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
@@ -727,4 +730,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0944-delete-columns-to-make-sorted](https://github.com/nikhilsharm23/75daysLeetcodeChallenge/tree/master/0944-delete-columns-to-make-sorted) |
+## Enumeration
+|  |
+| ------- |
+| [0845-longest-mountain-in-array](https://github.com/nikhilsharm23/75daysLeetcodeChallenge/tree/master/0845-longest-mountain-in-array) |
 <!---LeetCode Topics End-->
