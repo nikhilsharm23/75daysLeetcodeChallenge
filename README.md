@@ -68,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0724-find-pivot-index](https://github.com/nikhilsharm23/75daysLeetcodeChallenge/tree/master/0724-find-pivot-index) |
 | [0739-daily-temperatures](https://github.com/nikhilsharm23/75daysLeetcodeChallenge/tree/master/0739-daily-temperatures) |
 | [0778-swim-in-rising-water](https://github.com/nikhilsharm23/75daysLeetcodeChallenge/tree/master/0778-swim-in-rising-water) |
+| [0809-expressive-words](https://github.com/nikhilsharm23/75daysLeetcodeChallenge/tree/master/0809-expressive-words) |
 | [0845-longest-mountain-in-array](https://github.com/nikhilsharm23/75daysLeetcodeChallenge/tree/master/0845-longest-mountain-in-array) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/nikhilsharm23/75daysLeetcodeChallenge/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0875-koko-eating-bananas](https://github.com/nikhilsharm23/75daysLeetcodeChallenge/tree/master/0875-koko-eating-bananas) |
@@ -196,6 +197,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0567-permutation-in-string](https://github.com/nikhilsharm23/75daysLeetcodeChallenge/tree/master/0567-permutation-in-string) |
 | [0680-valid-palindrome-ii](https://github.com/nikhilsharm23/75daysLeetcodeChallenge/tree/master/0680-valid-palindrome-ii) |
 | [0767-reorganize-string](https://github.com/nikhilsharm23/75daysLeetcodeChallenge/tree/master/0767-reorganize-string) |
+| [0809-expressive-words](https://github.com/nikhilsharm23/75daysLeetcodeChallenge/tree/master/0809-expressive-words) |
 | [0944-delete-columns-to-make-sorted](https://github.com/nikhilsharm23/75daysLeetcodeChallenge/tree/master/0944-delete-columns-to-make-sorted) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/nikhilsharm23/75daysLeetcodeChallenge/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1189-maximum-number-of-balloons](https://github.com/nikhilsharm23/75daysLeetcodeChallenge/tree/master/1189-maximum-number-of-balloons) |
@@ -280,6 +282,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/nikhilsharm23/75daysLeetcodeChallenge/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0658-find-k-closest-elements](https://github.com/nikhilsharm23/75daysLeetcodeChallenge/tree/master/0658-find-k-closest-elements) |
 | [0680-valid-palindrome-ii](https://github.com/nikhilsharm23/75daysLeetcodeChallenge/tree/master/0680-valid-palindrome-ii) |
+| [0809-expressive-words](https://github.com/nikhilsharm23/75daysLeetcodeChallenge/tree/master/0809-expressive-words) |
 | [0845-longest-mountain-in-array](https://github.com/nikhilsharm23/75daysLeetcodeChallenge/tree/master/0845-longest-mountain-in-array) |
 | [0881-boats-to-save-people](https://github.com/nikhilsharm23/75daysLeetcodeChallenge/tree/master/0881-boats-to-save-people) |
 | [0905-sort-array-by-parity](https://github.com/nikhilsharm23/75daysLeetcodeChallenge/tree/master/0905-sort-array-by-parity) |
