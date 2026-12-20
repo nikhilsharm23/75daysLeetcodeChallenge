@@ -202,6 +202,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0680-valid-palindrome-ii](https://github.com/nikhilsharm23/75daysLeetcodeChallenge/tree/master/0680-valid-palindrome-ii) |
 | [0767-reorganize-string](https://github.com/nikhilsharm23/75daysLeetcodeChallenge/tree/master/0767-reorganize-string) |
 | [0809-expressive-words](https://github.com/nikhilsharm23/75daysLeetcodeChallenge/tree/master/0809-expressive-words) |
+| [0838-push-dominoes](https://github.com/nikhilsharm23/75daysLeetcodeChallenge/tree/master/0838-push-dominoes) |
 | [0944-delete-columns-to-make-sorted](https://github.com/nikhilsharm23/75daysLeetcodeChallenge/tree/master/0944-delete-columns-to-make-sorted) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/nikhilsharm23/75daysLeetcodeChallenge/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1189-maximum-number-of-balloons](https://github.com/nikhilsharm23/75daysLeetcodeChallenge/tree/master/1189-maximum-number-of-balloons) |
@@ -287,6 +288,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0658-find-k-closest-elements](https://github.com/nikhilsharm23/75daysLeetcodeChallenge/tree/master/0658-find-k-closest-elements) |
 | [0680-valid-palindrome-ii](https://github.com/nikhilsharm23/75daysLeetcodeChallenge/tree/master/0680-valid-palindrome-ii) |
 | [0809-expressive-words](https://github.com/nikhilsharm23/75daysLeetcodeChallenge/tree/master/0809-expressive-words) |
+| [0838-push-dominoes](https://github.com/nikhilsharm23/75daysLeetcodeChallenge/tree/master/0838-push-dominoes) |
 | [0845-longest-mountain-in-array](https://github.com/nikhilsharm23/75daysLeetcodeChallenge/tree/master/0845-longest-mountain-in-array) |
 | [0881-boats-to-save-people](https://github.com/nikhilsharm23/75daysLeetcodeChallenge/tree/master/0881-boats-to-save-people) |
 | [0905-sort-array-by-parity](https://github.com/nikhilsharm23/75daysLeetcodeChallenge/tree/master/0905-sort-array-by-parity) |
@@ -388,6 +390,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0152-maximum-product-subarray](https://github.com/nikhilsharm23/75daysLeetcodeChallenge/tree/master/0152-maximum-product-subarray) |
 | [0410-split-array-largest-sum](https://github.com/nikhilsharm23/75daysLeetcodeChallenge/tree/master/0410-split-array-largest-sum) |
 | [0509-fibonacci-number](https://github.com/nikhilsharm23/75daysLeetcodeChallenge/tree/master/0509-fibonacci-number) |
+| [0838-push-dominoes](https://github.com/nikhilsharm23/75daysLeetcodeChallenge/tree/master/0838-push-dominoes) |
 | [0845-longest-mountain-in-array](https://github.com/nikhilsharm23/75daysLeetcodeChallenge/tree/master/0845-longest-mountain-in-array) |
 | [0918-maximum-sum-circular-subarray](https://github.com/nikhilsharm23/75daysLeetcodeChallenge/tree/master/0918-maximum-sum-circular-subarray) |
 | [1186-maximum-subarray-sum-with-one-deletion](https://github.com/nikhilsharm23/75daysLeetcodeChallenge/tree/master/1186-maximum-subarray-sum-with-one-deletion) |
