@@ -110,6 +110,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1991-find-the-middle-index-in-array](https://github.com/nikhilsharm23/75daysLeetcodeChallenge/tree/master/1991-find-the-middle-index-in-array) |
 | [2321-maximum-score-of-spliced-array](https://github.com/nikhilsharm23/75daysLeetcodeChallenge/tree/master/2321-maximum-score-of-spliced-array) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/nikhilsharm23/75daysLeetcodeChallenge/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
+| [2563-count-the-number-of-fair-pairs](https://github.com/nikhilsharm23/75daysLeetcodeChallenge/tree/master/2563-count-the-number-of-fair-pairs) |
 | [3046-split-the-array](https://github.com/nikhilsharm23/75daysLeetcodeChallenge/tree/master/3046-split-the-array) |
 ## Hash Table
 |  |
@@ -181,6 +182,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1679-max-number-of-k-sum-pairs](https://github.com/nikhilsharm23/75daysLeetcodeChallenge/tree/master/1679-max-number-of-k-sum-pairs) |
 | [1710-maximum-units-on-a-truck](https://github.com/nikhilsharm23/75daysLeetcodeChallenge/tree/master/1710-maximum-units-on-a-truck) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/nikhilsharm23/75daysLeetcodeChallenge/tree/master/1838-frequency-of-the-most-frequent-element) |
+| [2563-count-the-number-of-fair-pairs](https://github.com/nikhilsharm23/75daysLeetcodeChallenge/tree/master/2563-count-the-number-of-fair-pairs) |
 ## String
 |  |
 | ------- |
@@ -303,6 +305,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1679-max-number-of-k-sum-pairs](https://github.com/nikhilsharm23/75daysLeetcodeChallenge/tree/master/1679-max-number-of-k-sum-pairs) |
 | [1721-swapping-nodes-in-a-linked-list](https://github.com/nikhilsharm23/75daysLeetcodeChallenge/tree/master/1721-swapping-nodes-in-a-linked-list) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/nikhilsharm23/75daysLeetcodeChallenge/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
+| [2563-count-the-number-of-fair-pairs](https://github.com/nikhilsharm23/75daysLeetcodeChallenge/tree/master/2563-count-the-number-of-fair-pairs) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -358,6 +361,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1631-path-with-minimum-effort](https://github.com/nikhilsharm23/75daysLeetcodeChallenge/tree/master/1631-path-with-minimum-effort) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/nikhilsharm23/75daysLeetcodeChallenge/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/nikhilsharm23/75daysLeetcodeChallenge/tree/master/1838-frequency-of-the-most-frequent-element) |
+| [2563-count-the-number-of-fair-pairs](https://github.com/nikhilsharm23/75daysLeetcodeChallenge/tree/master/2563-count-the-number-of-fair-pairs) |
 ## Greedy
 |  |
 | ------- |
